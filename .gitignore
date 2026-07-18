@@ -1,0 +1,25 @@
+# Dados
+data/*.csv
+data/*.zip
+
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Credenciais
+kaggle.json
+.env
+
+# Sistema operacional
+.DS_Store
+
+# MLflow (backend sqlite, se usado)
+mlflow.db
