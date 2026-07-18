@@ -1,4 +1,4 @@
-# Datathon 7MLET — Grupo XX
+# Datathon 7MLET — Grupo Rodrigo HT Cavalcanti
 
 Plataforma de experimentação adaptativa para decisão de ofertas em canais digitais de uma instituição financeira, usando **multi-armed bandit** (Thompson Sampling) comparado a um baseline de regra fixa.
 
