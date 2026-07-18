@@ -93,9 +93,3 @@ Na operação, o **Amazon CloudWatch** concentraria logs, latência e métricas 
 - [x] **Etapa 5** — API FastAPI (`src/app.py`) com endpoint `POST /recommend`
 - [x] **Etapa 6** — Arquitetura-alvo em nuvem (AWS) descrita neste README
 - [x] **Etapa 7** — Ciclo de vida MLOps: tracking no MLflow (`src/track_experiments.py`)
-- [ ] **Etapa 8** — Vídeo pitch (até 5 min)
-
-## Equipe
-
-- _[Nome — RM]_
-- _[Nome — RM]_
